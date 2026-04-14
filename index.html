@@ -5,17 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mega Feirão</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
-
-<style>
-
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Oferta Premium</title>
-
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
 
 <style>
@@ -23,7 +12,7 @@
 body{
 margin:0;
 font-family:'Poppins',sans-serif;
-background:#020617;
+background:linear-gradient(135deg,#052e16,#065f46,#022c22);
 display:flex;
 justify-content:center;
 align-items:center;
@@ -42,36 +31,22 @@ padding:20px;
 /* CARD */
 
 .card{
-background:linear-gradient(180deg,#020617,#0f172a);
-border-radius:20px;
+background:#ffffff;
+color:#022c22;
+border-radius:24px;
 padding:30px;
-box-shadow:0 0 60px rgba(0,255,255,0.08);
-border:1px solid rgba(0,255,255,0.15);
-position:relative;
-overflow:hidden;
+box-shadow:0 25px 80px rgba(0,0,0,0.6);
+text-align:center;
 }
 
-/* EFEITO GLOW */
-
-.card::before{
-content:"";
-position:absolute;
-width:200px;
-height:200px;
-background:radial-gradient(circle,#06b6d4,transparent);
-top:-50px;
-right:-50px;
-opacity:0.4;
-}
-
-/* TAG */
+/* BADGE */
 
 .badge{
-font-size:12px;
-background:#06b6d4;
-color:#022c22;
-padding:6px 14px;
+background:#16a34a;
+color:white;
+padding:8px 18px;
 border-radius:50px;
+font-size:12px;
 font-weight:700;
 display:inline-block;
 margin-bottom:15px;
@@ -79,85 +54,88 @@ margin-bottom:15px;
 
 /* TITULO */
 
-.brand{
-font-size:32px;
+.title{
+font-size:34px;
 font-weight:800;
-margin-bottom:8px;
+margin-bottom:10px;
 }
 
 /* SUB */
 
 .subtitle{
 font-size:14px;
-color:#94a3b8;
+color:#065f46;
 margin-bottom:20px;
 }
 
 /* PREÇO */
 
-.price{
+.price-box{
+background:#ecfdf5;
+border-radius:16px;
+padding:20px;
 margin-bottom:20px;
 }
 
 .old{
 text-decoration:line-through;
-color:#64748b;
+color:#6b7280;
 font-size:14px;
 }
 
 .new{
-font-size:44px;
+font-size:48px;
 font-weight:800;
-color:#06b6d4;
+color:#16a34a;
 margin-top:5px;
 }
 
-/* BENEFICIOS */
+/* LISTA */
 
 .list{
-margin-bottom:25px;
+text-align:left;
+margin-bottom:20px;
 }
 
-.item{
-font-size:14px;
+.list div{
 margin-bottom:8px;
+font-size:14px;
 }
 
 /* BOTÃO */
 
 .cta{
 display:block;
-text-align:center;
-padding:16px;
-border-radius:12px;
-font-weight:800;
+padding:18px;
+border-radius:14px;
 font-size:18px;
-background:linear-gradient(90deg,#06b6d4,#3b82f6);
-color:white;
+font-weight:800;
 text-decoration:none;
+color:white;
+background:linear-gradient(90deg,#16a34a,#22c55e);
+box-shadow:0 10px 40px rgba(34,197,94,0.6);
 transition:0.3s;
-box-shadow:0 0 20px rgba(6,182,212,0.6);
 }
 
 .cta:hover{
 transform:scale(1.05);
-box-shadow:0 0 40px rgba(6,182,212,1);
 }
 
-/* LINHA */
+/* ALERTA */
 
-.divider{
-height:1px;
-background:rgba(255,255,255,0.08);
-margin:20px 0;
+.timer{
+margin-top:15px;
+font-size:13px;
+color:#dc2626;
+font-weight:bold;
 }
 
-/* RODAPÉ */
+/* FOOTER */
 
 .footer{
+margin-top:15px;
 font-size:12px;
-color:#64748b;
-text-align:center;
+color:#065f46;
 }
 
 </style>
@@ -169,52 +147,35 @@ text-align:center;
 
 <div class="card">
 
-<div class="badge">ACESSO VIP</div>
+<div class="badge">🔥 OFERTA DISPONÍVEL</div>
 
-<div class="brand">OFERTA EXCLUSIVA</div>
+<div class="title">MEGA FEIRÃO</div>
 
 <div class="subtitle">
-Liberado apenas hoje para você
+Aproveite agora antes que acabe
 </div>
 
-<div class="price">
+<div class="price-box">
 <div class="old">De R$ 7.865,00</div>
 <div class="new">R$ 79,97</div>
 </div>
 
 <div class="list">
-<div class="item">✔ Acesso imediato</div>
-<div class="item">✔ Desconto máximo liberado</div>
-<div class="item">✔ Atendimento prioritário</div>
+<div>✔ Liberação imediata</div>
+<div>✔ Desconto exclusivo</div>
+<div>✔ Compra 100% segura</div>
 </div>
 
-<a class="cta" href="#">
-LIBERAR AGORA →
-</a>
-
-<div class="divider"></div>
-
-<div class="footer">
-🔒 Ambiente seguro • Compra protegida
-</div>
-
-</div>
-
-</div>
-
-</body>
-</html>
-
-<a class="cta" href="https://veedasidley-glitch.github.io/promocoescomecodemesabril2026/inicio/">
-⚡ ACESSAR DESCONTO →
+<a class="cta" href="https://aritadesai213-dev.github.io/promocoestacomtudomesabril2026/inicio/">
+GARANTIR AGORA →
 </a>
 
 <div class="timer">
-⏳ Promoção pode encerrar a qualquer momento
+⚠ Oferta por tempo limitado
 </div>
 
 <div class="footer">
-🔒 Ambiente seguro • Transação protegida
+🔒 Ambiente seguro • Pagamento protegido
 </div>
 
 </div>
